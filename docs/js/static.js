@@ -1,0 +1,1 @@
+document.addEventListener('submit',function(e){if(e.target.getAttribute('data-demo')){e.preventDefault();var n=document.getElementById('demo-note');if(n){n.hidden=false;setTimeout(function(){n.hidden=true},3500)}}},true);

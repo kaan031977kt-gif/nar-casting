@@ -1,0 +1,15 @@
+{
+  "name": "nar-casting-menajerlik",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NAR CASTING & MENAJERL\u0130K \u2014 cast ajans\u0131 web sitesi ve y\u00f6netim paneli",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "create-admin": "node scripts/create-admin.js",
+    "backup": "node scripts/backup.js",
+    "test": "node tests/e2e.js"
+  }
+}
