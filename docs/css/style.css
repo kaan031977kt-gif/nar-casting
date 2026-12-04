@@ -529,6 +529,6 @@ body.lb-open { overflow: hidden; }
 
 .admin-link { margin-left: 1.2rem; padding: .5rem .9rem; border: 1px solid var(--line); color: var(--text); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .admin-link:hover, .admin-link:focus-visible { border-color: var(--accent); color: var(--accent); }
-@media (max-width: 800px) { .admin-link { display: none; } }
+@media (max-width: 960px), (pointer: coarse) and (max-width: 1100px) { .admin-link { display: none; } }
 
 .demo-note{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:99;background:#c2a574;color:#0a0a0b;padding:.6rem 1rem;font-size:.85rem;max-width:90%;text-align:center}.demo-note[hidden]{display:none}.profile__pick,[data-shortlist-btn],.navcount{display:none!important}
