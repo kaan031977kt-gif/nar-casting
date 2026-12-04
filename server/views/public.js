@@ -77,6 +77,7 @@ ${ld}
       <span class="nav-toggle__bars" aria-hidden="true"></span>
     </button>
     <nav id="site-nav" class="site-nav" aria-label="Ana menü"><ul>${nav}</ul></nav>
+    <a class="admin-link" href="/yonetim/" rel="nofollow">Yönetici girişi</a>
   </div>
 </header>
 <main id="icerik">

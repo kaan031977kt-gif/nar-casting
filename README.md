@@ -17,6 +17,3 @@ Komut satırı: `npm start`, `npm run create-admin`, `npm run backup`, `npm test
 
 ## Yayına alırken
 `HOST=0.0.0.0`, HTTPS (ters proxy) + `COOKIE_SECURE=1 TRUST_PROXY=1`, `data/` klasörünü düzenli yedekleyin, KVKK metnini hukuk danışmanına inceletin, Site İçeriği'nden gerçek site adresini girin.
-
-## Taslak site (GitHub Pages)
-`docs/` klasörü, sunucusuz çalışan statik taslak önizlemedir (formlar gönderilmez). Gerçek site için Node sunucusu kullanılır. Bu depoda veri, veritabanı veya şifre yoktur.
