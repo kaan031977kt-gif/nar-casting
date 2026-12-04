@@ -529,4 +529,19 @@ body.lb-open { overflow: hidden; }
 
 .admin-link { margin-left: 1.2rem; padding: .5rem .9rem; border: 1px solid var(--line); color: var(--text); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .admin-link:hover, .admin-link:focus-visible { border-color: var(--accent); color: var(--accent); }
-@media (max-width: 960px), (pointer: coarse) and (max-width: 1100px) { .admin-link { display: none; } }
+@media (max-width: 1080px), (pointer: coarse) and (max-width: 1100px) { .admin-link { display: none; } }
+
+/* Header düzeni: satır kırılmasını önle, hizayı eşitle */
+.header__bar { gap: 1.5rem; }
+.brand { flex: none; }
+.brand__name { white-space: nowrap; letter-spacing: 0.24em; }
+.site-nav { margin-left: auto; }
+.site-nav ul { align-items: center; gap: clamp(1rem, 2vw, 2.25rem); }
+.site-nav a { white-space: nowrap; letter-spacing: 0.18em; }
+.admin-link { flex: none; margin-left: 0; line-height: 1; }
+@media (min-width: 961px) and (max-width: 1240px) {
+  .brand__name { font-size: 0.9rem; letter-spacing: 0.14em; }
+  .site-nav a { letter-spacing: 0.1em; font-size: 0.7rem; }
+  .site-nav ul { gap: 1rem; }
+  .admin-link { padding: 0.5rem 0.7rem; letter-spacing: 0.1em; }
+}
